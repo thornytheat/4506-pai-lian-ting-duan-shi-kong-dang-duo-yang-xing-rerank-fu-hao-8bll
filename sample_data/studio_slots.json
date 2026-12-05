@@ -1,0 +1,250 @@
+{
+  "effective": 1790000000,
+  "reader": {
+    "name": "service-desk",
+    "roles": [
+      "public"
+    ]
+  },
+  "catalog": [
+    {
+      "key": "R-N12",
+      "title": "东社小厅 排练 合唱",
+      "content": "排练时不启用扩音。",
+      "aliases": [
+        "排练"
+      ],
+      "region": "east",
+      "family": "rank-studios",
+      "source": "east-club",
+      "starts": 1790000000,
+      "ends": 1790007700,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "room": "hall-a",
+        "shows": [
+          "voice"
+        ],
+        "seats": 24,
+        "bookable_from": 1790004700,
+        "lead_minutes": 5,
+        "reserve_minutes": 80,
+        "piano_kind": "upright",
+        "max_db": 76,
+        "accessible": 1
+      }
+    },
+    {
+      "key": "R-N13",
+      "title": "东社阶厅排练",
+      "content": "合唱团可用，带钢琴。",
+      "aliases": [
+        "排练"
+      ],
+      "region": "east",
+      "family": "rank-studios",
+      "source": "east-club",
+      "starts": 1790000000,
+      "ends": 1790008800,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "room": "hall-b",
+        "shows": [
+          "voice"
+        ],
+        "seats": 24,
+        "bookable_from": 1790004900,
+        "lead_minutes": 5,
+        "reserve_minutes": 80,
+        "piano_kind": "upright",
+        "max_db": 76,
+        "accessible": 1
+      }
+    },
+    {
+      "key": "R-R18",
+      "title": "河边室内排练厅",
+      "content": "合唱 人声替班可调。",
+      "aliases": [
+        "排练"
+      ],
+      "region": "river",
+      "family": "rank-studios",
+      "source": "river-stage",
+      "starts": 1790000000,
+      "ends": 1790010100,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "room": "hall-r",
+        "shows": [
+          "voice"
+        ],
+        "seats": 24,
+        "bookable_from": 1790006200,
+        "lead_minutes": 5,
+        "reserve_minutes": 80,
+        "piano_kind": "upright",
+        "max_db": 76,
+        "accessible": 1
+      }
+    },
+    {
+      "key": "R-W19",
+      "title": "西社普通排练小间",
+      "content": "只接小型五人练习。",
+      "aliases": [
+        "排练"
+      ],
+      "region": "east",
+      "family": "rank-studios",
+      "source": "west-room",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "room": "hall-s",
+        "shows": [
+          "voice"
+        ],
+        "seats": 6,
+        "bookable_from": 1790004700,
+        "lead_minutes": 5,
+        "reserve_minutes": 80,
+        "piano_kind": "upright",
+        "max_db": 76,
+        "accessible": 1
+      }
+    },
+    {
+      "key": "R-P22",
+      "title": "河西鼓房 排练",
+      "content": "此房供打击乐班。",
+      "aliases": [
+        "排练"
+      ],
+      "region": "east",
+      "family": "rank-studios",
+      "source": "percussion",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "room": "hall-p",
+        "shows": [
+          "percussion"
+        ],
+        "seats": 24,
+        "bookable_from": 1790004700,
+        "lead_minutes": 5,
+        "reserve_minutes": 80,
+        "piano_kind": "upright",
+        "max_db": 76,
+        "accessible": 1
+      }
+    },
+    {
+      "key": "R-W24",
+      "title": "河西礼堂二层排练",
+      "content": "短时合唱，应提前布置座椅。",
+      "aliases": [
+        "排练"
+      ],
+      "region": "west",
+      "family": "rank-studios",
+      "source": "west-room",
+      "starts": 1790000000,
+      "ends": 1790009700,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "room": "hall-q",
+        "shows": [
+          "voice"
+        ],
+        "seats": 24,
+        "bookable_from": 1790006750,
+        "lead_minutes": 5,
+        "reserve_minutes": 80,
+        "piano_kind": "upright",
+        "max_db": 76,
+        "accessible": 1
+      }
+    }
+  ],
+  "dictionary": [
+    {
+      "key": "desk-words",
+      "from": "练声",
+      "to": "排练",
+      "mode": "replace",
+      "priority": 5
+    },
+    {
+      "key": "general-note",
+      "from": "查一查",
+      "to": "排练",
+      "mode": "expand",
+      "priority": 1
+    }
+  ],
+  "policy": [],
+  "signals": [
+    {
+      "key": "0-original",
+      "subject": "R-N12",
+      "schema": "room.v1",
+      "sampled": 1790003500,
+      "arrived": 1790003510,
+      "values": {
+        "held_minutes": 2,
+        "window_minutes": 75
+      }
+    },
+    {
+      "key": "1-original",
+      "subject": "R-N13",
+      "schema": "room.v1",
+      "sampled": 1790003500,
+      "arrived": 1790003510,
+      "values": {
+        "held_minutes": 18,
+        "window_minutes": 75
+      }
+    },
+    {
+      "key": "2-original",
+      "subject": "R-R18",
+      "schema": "room.v1",
+      "sampled": 1790003500,
+      "arrived": 1790003510,
+      "values": {
+        "held_minutes": 15,
+        "window_minutes": 92
+      }
+    }
+  ],
+  "query": {
+    "id": "opening-request",
+    "text": "练声",
+    "at": 1790003900,
+    "start": 1790004400,
+    "stop": 1790009950,
+    "filters": {
+      "people": 12,
+      "minutes": 26,
+      "usage": "voice"
+    },
+    "limit": 3
+  }
+}

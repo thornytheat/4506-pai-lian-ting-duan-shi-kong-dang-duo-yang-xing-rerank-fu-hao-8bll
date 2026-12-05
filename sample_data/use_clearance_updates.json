@@ -1,0 +1,211 @@
+{
+  "clock": 1790016000,
+  "steps": [
+    {
+      "action": "stage",
+      "payload": {
+        "ticket": "counter-revision",
+        "channel": "catalog",
+        "base": 1,
+        "operations": [
+          {
+            "key": "R-N13",
+            "title": "东社阶厅排练",
+            "content": "合唱团可用，带钢琴。\n本条目由值班人员复核。",
+            "aliases": [
+              "排练"
+            ],
+            "region": "east",
+            "family": "rank-studios",
+            "source": "east-club",
+            "starts": 1790000000,
+            "ends": 1790008800,
+            "roles": [
+              "public"
+            ],
+            "attrs": {
+              "room": "hall-b",
+              "shows": [
+                "voice"
+              ],
+              "seats": 24,
+              "bookable_from": 1790004900,
+              "lead_minutes": 5,
+              "reserve_minutes": 80,
+              "piano_kind": "upright",
+              "max_db": 76,
+              "accessible": 1
+            }
+          },
+          {
+            "key": "unclear-entry",
+            "title": "东社阶厅排练",
+            "content": "合唱团可用，带钢琴。\n本条目由值班人员复核。",
+            "aliases": [
+              "排练"
+            ],
+            "region": "east",
+            "family": "rank-studios",
+            "source": "east-club",
+            "starts": 1790000000,
+            "ends": 1790008800,
+            "roles": [
+              "public"
+            ],
+            "attrs": {
+              "room": "hall-b",
+              "shows": [
+                "voice"
+              ],
+              "seats": 24,
+              "bookable_from": 1790004900,
+              "lead_minutes": 5,
+              "reserve_minutes": 80,
+              "unexpected": "??",
+              "piano_kind": "upright",
+              "max_db": 76,
+              "accessible": 1
+            }
+          },
+          {
+            "key": "R-N13",
+            "title": "东社阶厅排练",
+            "content": "合唱团可用，带钢琴。\n本条目由值班人员复核。",
+            "aliases": [
+              "排练"
+            ],
+            "region": "east",
+            "family": "rank-studios",
+            "source": "east-club",
+            "starts": 1790000000,
+            "ends": 1790008800,
+            "roles": [
+              "public"
+            ],
+            "attrs": {
+              "room": "hall-b",
+              "shows": [
+                "voice"
+              ],
+              "seats": 24,
+              "bookable_from": 1790004900,
+              "lead_minutes": 5,
+              "reserve_minutes": 80,
+              "piano_kind": "upright",
+              "max_db": 76,
+              "accessible": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "action": "publish",
+      "payload": {
+        "ticket": "counter-revision",
+        "effective": 1790004810
+      }
+    },
+    {
+      "action": "stage",
+      "payload": {
+        "ticket": "restriction-notice",
+        "channel": "policy",
+        "base": 1,
+        "operations": [
+          {
+            "key": "upstream-hold",
+            "action": "block",
+            "axis": "key",
+            "target": "R-N12",
+            "reason": "ROOM_BOOKING_WITHDRAWN",
+            "subject": "*",
+            "starts": 1790000000,
+            "ends": 4000000000
+          }
+        ]
+      }
+    },
+    {
+      "action": "publish",
+      "payload": {
+        "ticket": "restriction-notice",
+        "effective": 1790004960
+      }
+    },
+    {
+      "action": "stage",
+      "payload": {
+        "ticket": "counter-arrivals",
+        "channel": "signals",
+        "base": 1,
+        "operations": [
+          {
+            "key": "unsupported",
+            "subject": "R-R18",
+            "schema": "unknown-v9",
+            "sampled": 1790005100,
+            "arrived": 1790005110,
+            "values": {
+              "held_minutes": 15,
+              "window_minutes": 92
+            }
+          },
+          {
+            "key": "wrong-clock-order",
+            "subject": "R-R18",
+            "schema": "room.v1",
+            "sampled": 1790005100,
+            "arrived": 1790005000,
+            "values": {
+              "held_minutes": 15,
+              "window_minutes": 92
+            }
+          },
+          {
+            "key": "fresh-counter",
+            "subject": "R-R18",
+            "schema": "room.v1",
+            "sampled": 1790005220,
+            "arrived": 1790005230,
+            "values": {
+              "held_minutes": 15,
+              "window_minutes": 92
+            }
+          },
+          {
+            "key": "arrives-after-cutoff",
+            "subject": "R-R18",
+            "schema": "room.v1",
+            "sampled": 1790005400,
+            "arrived": 1790006000,
+            "values": {
+              "held_minutes": 15,
+              "window_minutes": 92
+            }
+          }
+        ]
+      }
+    },
+    {
+      "action": "publish",
+      "payload": {
+        "ticket": "counter-arrivals",
+        "effective": 1790005080
+      }
+    }
+  ],
+  "query": {
+    "id": "revision-request",
+    "text": "练声",
+    "at": 1790005800,
+    "start": 1790004400,
+    "stop": 1790009950,
+    "filters": {
+      "people": 12,
+      "minutes": 26,
+      "usage": "voice"
+    },
+    "limit": 3
+  }
+}

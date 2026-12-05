@@ -1,0 +1,13 @@
+{
+  "id": "opening-request",
+  "text": "练声",
+  "at": 1790003900,
+  "start": 1790004400,
+  "stop": 1790009950,
+  "filters": {
+    "people": 12,
+    "minutes": 26,
+    "usage": "voice"
+  },
+  "limit": 3
+}

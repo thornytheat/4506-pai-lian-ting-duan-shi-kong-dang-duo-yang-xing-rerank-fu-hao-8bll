@@ -1,0 +1,94 @@
+{
+  "intent": "rank-studios",
+  "attributes": {
+    "room": {
+      "type": "text"
+    },
+    "shows": {
+      "type": "set"
+    },
+    "seats": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "bookable_from": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "lead_minutes": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "reserve_minutes": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "piano_kind": {
+      "type": "text"
+    },
+    "max_db": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "accessible": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    }
+  },
+  "filters": {
+    "people": {
+      "type": "number",
+      "min": 1,
+      "max": 180
+    },
+    "minutes": {
+      "type": "number",
+      "min": 1,
+      "max": 360
+    },
+    "usage": {
+      "type": "text"
+    },
+    "needs_piano": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "sound_db": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "step_free": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    }
+  },
+  "schemas": {
+    "room.v1": {
+      "held_minutes": [
+        0,
+        300
+      ],
+      "window_minutes": [
+        0,
+        360
+      ]
+    }
+  },
+  "channels": {
+    "available-minutes": 0.65,
+    "intended-use": 0.95
+  },
+  "result": "studio_slots",
+  "signal_ttl": 2400,
+  "provider_cap": 1,
+  "confidential": false
+}
